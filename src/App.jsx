@@ -231,6 +231,10 @@ const OBSERVATION_CATALOG = [
     observation: "End cap missing at marked location in iso.",
     recommendation: "End cap to be provided.",
   },
+   {
+    observation: "CS-U clamp support observed corroded at marked location in iso.",
+    recommendation: "Replace CS-U clamps with SS-U Clamps.",
+  },
   
 ];
 
