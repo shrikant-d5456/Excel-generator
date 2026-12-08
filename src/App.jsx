@@ -210,6 +210,18 @@ const OBSERVATION_CATALOG = [
   {
     observation: "Support welded directly on Pipe at the location as marked in iso.",
     recommendation: "",
+  }, 
+  {
+    observation: "Support missing observed at marked location in iso.",
+    recommendation: "Support to be provided.",
+  },
+  {
+    observation: "Trunnion Support foundation broken at marked location in iso.",
+    recommendation: "Trunnion Support foundation to be repaired.",
+  },
+   {
+    observation: "Support found offset at marked location in iso.",
+    recommendation: "",
   },
    {
     observation: "CP found missing at the location as marked in iso.",
@@ -655,11 +667,11 @@ function App() {
             <p>Add observations to each location sheet; recommendations are filled automatically.</p>
           </div>
           <label className="sheet-count-field">
-            <span>Total location sheets (1–20)</span>
+            <span>Total location sheets (1–40)</span>
             <input
               type="number"
               min="1"
-              max="20"
+              max="40"
               step="1"
               value={sheetCountDraftsByRow[rowId] ?? String(loopData.sheetCount)}
               onChange={(event) => {
@@ -669,13 +681,13 @@ function App() {
                   [rowId]: value,
                 }));
                 const count = Number(value);
-                if (Number.isInteger(count) && count >= 1 && count <= 20) {
+                if (Number.isInteger(count) && count >= 1 && count <= 40) {
                   updateSheetCount(rowId, count);
                 }
               }}
               onBlur={(event) => {
                 const count = Number(event.target.value);
-                if (!Number.isInteger(count) || count < 1 || count > 20) {
+                if (!Number.isInteger(count) || count < 1 || count > 40) {
                   setSheetCountDraftsByRow((current) => ({
                     ...current,
                     [rowId]: String(loopData.sheetCount),

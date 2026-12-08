@@ -1538,7 +1538,7 @@ td:nth-child(6) {
   gap: 5px;
   margin-left: auto;
   padding: 6px 9px;
-  border: 1px solid #dfe9e2;
+  border: 1px solid #0051ff;
   border-radius: 5px;
   color: #0051ff;
   background: #fff;
@@ -1672,7 +1672,7 @@ td:nth-child(6) {
 }
 
 .add-field-controls button:hover {
-  background: #20583d;
+  background: #002aff;
 }
 
 .add-field-controls .cancel-add-field {
