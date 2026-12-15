@@ -287,7 +287,7 @@ function buildReport(XLSX, row, mappings, customFields, rowNumber, findings) {
     return header ? (row[header] ?? "") : "";
   };
   const loopDetails = [
-    ["Unit", "FR NVPS", "", ""],
+    ["Unit", "FR APS", "", ""],
     ["Loop no", valueFor("loop"), "", ""],
     ["Loop Description", valueFor("description"), "", ""],
     ["Operating temp (°C)", valueFor("temperature"), "", ""],
