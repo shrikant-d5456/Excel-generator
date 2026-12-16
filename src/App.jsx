@@ -667,11 +667,11 @@ function App() {
             <p>Add observations to each location sheet; recommendations are filled automatically.</p>
           </div>
           <label className="sheet-count-field">
-            <span>Total location sheets (1–40)</span>
+            <span>Total location sheets (1–80)</span>
             <input
               type="number"
               min="1"
-              max="40"
+              max="80"
               step="1"
               value={sheetCountDraftsByRow[rowId] ?? String(loopData.sheetCount)}
               onChange={(event) => {
@@ -681,13 +681,13 @@ function App() {
                   [rowId]: value,
                 }));
                 const count = Number(value);
-                if (Number.isInteger(count) && count >= 1 && count <= 40) {
+                if (Number.isInteger(count) && count >= 1 && count <= 80) {
                   updateSheetCount(rowId, count);
                 }
               }}
               onBlur={(event) => {
                 const count = Number(event.target.value);
-                if (!Number.isInteger(count) || count < 1 || count > 40) {
+                if (!Number.isInteger(count) || count < 1 || count > 80) {
                   setSheetCountDraftsByRow((current) => ({
                     ...current,
                     [rowId]: String(loopData.sheetCount),
