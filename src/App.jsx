@@ -140,6 +140,10 @@ const OBSERVATION_CATALOG = [
     recommendation: "Painting of the line shall be done as per the RPC.",
   },
   {
+    observation: "Replacement point found.",
+    recommendation: "",
+  },
+  {
     observation: "Black deposit observed at marked location in iso.",
     recommendation: "",
   },
@@ -148,8 +152,12 @@ const OBSERVATION_CATALOG = [
     recommendation: "",
   },
   {
-    observation: "Oily black deposit  was observed at location as marked in iso.",
+    observation: "Oily black deposit was observed at location as marked in iso.",
     recommendation: "",
+  },
+  {
+    observation: "Flange provision was observed at marked location in iso.",
+    recommendation: "Flange provision to be provided at mark location.",
   },
   {
     observation: "Insulation found removed at marked location in iso.",
@@ -221,7 +229,11 @@ const OBSERVATION_CATALOG = [
   },
    {
     observation: "Support found offset at marked location in iso.",
-    recommendation: "",
+    recommendation: "Support to be provided.",
+  },
+  {
+    observation: "Support found damage at marked location in iso.",
+    recommendation: "Support to be provided.",
   },
    {
     observation: "CP found missing at the location as marked in iso.",
